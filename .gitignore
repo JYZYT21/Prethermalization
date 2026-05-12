@@ -1,0 +1,79 @@
+# ===============================
+# System files
+# ===============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===============================
+# MATLAB temporary files
+# ===============================
+*.asv
+*.m~
+*.fig
+*.mat
+
+# ===============================
+# Julia temporary files
+# ===============================
+*.ji
+*.jl.cov
+*.jl.mem
+.julia/
+
+# ===============================
+# Generated numerical data
+# ===============================
+*.csv
+*.jld
+*.jld2
+*.h5
+*.hdf5
+*.bin
+*.dat
+
+# ===============================
+# Figures and output files
+# ===============================
+*.png
+*.jpg
+*.jpeg
+*.eps
+*.svg
+*.pdf
+
+figures/
+output/
+outputs/
+results/
+raw_data/
+processed_data/
+data/
+logs/
+
+# ===============================
+# Thesis and private documents
+# ===============================
+*.doc
+*.docx
+*.wps
+*.pages
+*.rtf
+
+thesis/
+private/
+notes_private/
+drafts/
+
+# ===============================
+# LaTeX auxiliary files
+# ===============================
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Prethermalization"
+message: "If you use this code, please cite this repository."
+type: software
+authors:
+  - family-names: Li
+    given-names: Xiaolong
+repository-code: "https://github.com/JYZYT21/Prethermalization"
+version: "1.0-thesis"
+date-released: "2026-05-12"
+license: "MIT"
+abstract: "Numerical simulations of prethermalization and time-crystalline dynamics in classical one-dimensional nearest-neighbor spin chains under Floquet driving and random multipolar driving."
+keywords:
+  - prethermalization
+  - discrete time crystal
+  - random multipolar driving
+  - Floquet driving
+  - classical spin systems
+  - nonequilibrium dynamics
